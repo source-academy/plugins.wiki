@@ -9,7 +9,7 @@ For more information, refer to the table of contents below
     - [[Plugin Structure]]
     - [[Plugin Manifest Structure]]
 - ### Installation, Building, Testing & Deployment
-    - [[Building & Testing]] (Start here)
+    - [[Building & Testing]] 
     - [[Creating a Plugin]]
     - [[Writing Test Cases]]
     - [[Updating a Plugin]]
