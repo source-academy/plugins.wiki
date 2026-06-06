@@ -7,3 +7,15 @@ Example:
   "type": "external"
 }
 ```
+
+## External Plugin Directory
+On building plugins with `yarn build`, an aggregation of all the manifests is created for each plugin type. For example, `runner.json` contains a JSON object where the key is the name and the value is the manifest. This holds similarly for `common.json` and `web.json`
+Example:
+
+```json
+{
+    "cse": {
+        "type": "installable"
+    }
+}
+```
