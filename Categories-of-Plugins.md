@@ -14,7 +14,7 @@ These plugins only have access to
 
 As such, only plugins which satisfy those conditions can be external plugins. An example is the class from [[What is a plugin?]], which only requires the channel it's attached to
 
-## Installable Plugins
+### Installable Plugins
 Installable plugins are not self-contained. They are meant to be installed as dependencies on the runner and host applications. They are eventually published to npm.
 
 Generally, they are meant to be used when the plugin needs information about the host application or the runner. An example is the `@sourceacademy/runner-cse` plugin, where the CSE plugin needs to know about the runner's internal execution. 
